@@ -1,0 +1,36 @@
+{
+  "name": "pulsofit-electron",
+  "version": "1.0.0",
+  "description": "Control de socios y membresías de gimnasio con versión web y de escritorio",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "vite build && electron .",
+    "web": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "desktop:pack": "npm run build && electron-builder --dir",
+    "desktop:dist": "npm run build && electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "vite": "^6.0.5"
+  },
+  "build": {
+    "appId": "sv.univo.pulsofit",
+    "productName": "PulsoFit",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "dependencies": {
+    "@material-symbols/svg-400": "0.50.0"
+  }
+}
