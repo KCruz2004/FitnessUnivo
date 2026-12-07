@@ -1,9 +1,9 @@
 import { icon } from './icons.js';
 import './style.css';
 
-const STORE_USERS = 'pulsofit.users.v1';
-const STORE_SESSION = 'pulsofit.session.v1';
-const STORE_MEMBERS = 'pulsofit.members.v1';
+const STORE_USERS = 'fitnessunivo.users.v1';
+const STORE_SESSION = 'fitnessunivo.session.v1';
+const STORE_MEMBERS = 'fitnessunivo.members.v1';
 const STATUSES = ['Prueba', 'Activa', 'Por vencer', 'Vencida', 'Suspendida'];
 const PLANS = ['Mensual', 'Trimestral', 'Anual', 'Estudiante', 'Pase diario'];
 const GOALS = ['Pérdida de peso', 'Ganar masa muscular', 'Resistencia', 'Salud general', 'Rehabilitación'];
@@ -43,7 +43,7 @@ function renderAuth(mode = 'login', message = '') {
   app.innerHTML = `
     <main class="auth-shell">
       <aside class="auth-cover">
-        <div class="brand"><span class="brand-mark">${icon('fitness_center')}</span> PulsoFit</div>
+        <div class="brand"><span class="brand-mark">${icon('fitness_center')}</span> FitnessUnivo</div>
         <div class="cover-content">
           <h1>Socios<br> en forma<span>.</span></h1>
           <p>Inscribí socios, elegí su plan y revisá qué membresías están activas o por renovar.</p>
@@ -61,7 +61,7 @@ function renderAuth(mode = 'login', message = '') {
             ${register ? '<label>Confirmar contraseña<input name="confirm" type="password" autocomplete="new-password" minlength="6" required></label>' : ''}
             <button class="button primary auth-submit" type="submit">${register ? 'Crear cuenta' : 'Entrar'} ${icon('arrow_forward')}</button>
           </form>
-          <p class="switch-auth">${register ? '¿Ya tenés cuenta?' : '¿Primera vez en PulsoFit?'} <button id="switchAuth" class="text-button">${register ? 'Iniciar sesión' : 'Crear cuenta'}</button></p>
+          <p class="switch-auth">${register ? '¿Ya tenés cuenta?' : '¿Primera vez en FitnessUnivo?'} <button id="switchAuth" class="text-button">${register ? 'Iniciar sesión' : 'Crear cuenta'}</button></p>
           <p class="privacy-note">Demostración académica. Usá datos ficticios.</p>
         </div>
       </section>
@@ -103,7 +103,7 @@ function renderDashboard() {
   app.innerHTML = `
     <header class="topbar">
       <div class="topbar-inner">
-        <div class="brand"><span class="brand-mark">${icon('fitness_center')}</span> PulsoFit</div>
+        <div class="brand"><span class="brand-mark">${icon('fitness_center')}</span> FitnessUnivo</div>
         <div class="profile">
           <span class="profile-name">${esc(activeUser.name)}</span>
           <span class="avatar" aria-hidden="true">${esc(initials(activeUser.name))}</span>

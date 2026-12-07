@@ -1,4 +1,4 @@
-# PulsoFit - Control de gimnasio
+# FitnessUnivo - Control de gimnasio
 
 Aplicación académica para administrar los socios y las membresías de un gimnasio. Incluye registro e inicio de sesión, inscripción y edición de socios (plan, objetivo de entrenamiento, entrenador, cuota y notas de progreso), filtros por estado de la membresía y persistencia local. Funciona en el navegador y como aplicación de escritorio con Electron.
 
@@ -75,7 +75,7 @@ y quítala con `Remove-Item Env:npm_config_script_shell` antes de ejecutar `npm 
 
 ## Guion breve para el video
 
-- **Introducción.** «PulsoFit es una aplicación para administrar un gimnasio.
+- **Introducción.** «FitnessUnivo es una aplicación para administrar un gimnasio.
   Cada socio tiene su plan, su objetivo de entrenamiento, el entrenador asignado,
   la cuota y el estado de su membresía, para saber quién está al día y quién
   debe renovar».

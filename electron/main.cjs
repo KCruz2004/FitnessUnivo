@@ -8,7 +8,7 @@ function createWindow() {
     minWidth: 960,
     minHeight: 640,
     backgroundColor: '#eef1ec',
-    title: 'PulsoFit',
+    title: 'FitnessUnivo',
     webPreferences: {
       nodeIntegration: false,
       contextIsolation: true,

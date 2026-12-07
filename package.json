@@ -1,5 +1,5 @@
 {
-  "name": "pulsofit-electron",
+  "name": "fitnessunivo-electron",
   "version": "1.0.0",
   "description": "Control de socios y membresías de gimnasio con versión web y de escritorio",
   "main": "electron/main.cjs",
@@ -16,8 +16,8 @@
     "vite": "^6.0.5"
   },
   "build": {
-    "appId": "sv.univo.pulsofit",
-    "productName": "PulsoFit",
+    "appId": "sv.univo.fitnessunivo",
+    "productName": "FitnessUnivo",
     "directories": {
       "output": "release"
     },
